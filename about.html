@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About | The Adventures of Mermaid Aria</title>
-  <meta name="description" content="About Sherene Rance and the story behind Mermaid Aria.">
+  <title>About the Author | Sherene Rance | The Adventures of Mermaid Aria</title>
+  <meta name="description" content="Sherene Rance, author of Aria's Big Wish, was born in Jamaica, raised in Brooklyn, and is a professional mermaid. Read the story behind Mermaid Aria.">
+  <link rel="canonical" href="https://mermaidaria.com/about.html">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="About the Author | Sherene Rance">
+  <meta property="og:description" content="The story behind Mermaid Aria, told by author Sherene Rance.">
+  <meta property="og:url" content="https://mermaidaria.com/about.html">
+  <meta property="og:image" content="https://mermaidaria.com/assets/img/author-sherene.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -12,6 +18,45 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/nav.css">
   <link rel="stylesheet" href="css/exit-intent.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://mermaidaria.com/about.html#sherene-rance",
+  "name": "Sherene Rance",
+  "url": "https://mermaidaria.com/about.html",
+  "image": "https://mermaidaria.com/assets/img/author-sherene.webp",
+  "jobTitle": "Children's book author",
+  "description": "Sherene Rance is the author of Aria's Big Wish, a children's picture book for ages 3 to 8. Born in Jamaica and raised in Brooklyn, New York, she is also a professional mermaid.",
+  "birthPlace": {
+    "@type": "Country",
+    "name": "Jamaica"
+  },
+  "homeLocation": {
+    "@type": "Place",
+    "name": "Brooklyn, New York"
+  },
+  "sameAs": [
+    "https://www.instagram.com/mermaid_aria_books"
+  ],
+  "worksFor": {
+    "@id": "https://mermaidaria.com/#publisher"
+  },
+  "subjectOf": {
+    "@id": "https://mermaidaria.com/book.html#book"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://mermaidaria.com/about.html",
+  "mainEntity": {
+    "@id": "https://mermaidaria.com/about.html#sherene-rance"
+  }
+}
+  </script>
 </head>
 <body>
 
@@ -32,19 +77,44 @@
     </ul>
   </header>
 
-  <main class="coming-soon-wrap">
-    <img loading="lazy" src="assets/img/character-aria.webp" alt="Mermaid Aria" class="coming-soon-img">
-    <h1 class="script">Coming Soon</h1>
-    <p>Aria's story — and the story behind her — is on its way.</p>
-    <a href="index.html" class="btn btn-primary">Back to Home</a>
+  <main class="author-page">
+    <h1 class="script center">About the Author</h1>
+
+    <img src="assets/img/author-sherene.webp" alt="Author Sherene Rance dressed as a mermaid in a waterfall pool, with a rainbow-colored tail fin and pearl necklaces" class="author-photo" width="1000" height="1503" fetchpriority="high">
+
+    <div class="author-copy">
+      <h2 class="author-name">&ndash; Sherene Rance, Author &ndash;</h2>
+      <p class="author-tagline"><em>Mermaid Aria is a mythical mermaid tale of friendship, with a plash of STEM.</em></p>
+
+      <p>Written by Sherene Rance, this children's book is perfect for young readers who love to use their imagination and go on exciting journeys with new characters. Join Aria on her underwater adventures and discover the wonders of the ocean!</p>
+
+      <p>Sherene was born on the small West Indian Island of Jamaica. As a child she moved to the US with her parents and grew up in Brooklyn, NY.</p>
+
+      <p>She was a shy girl who mostly lived in her imagination. But, on summer weekends she'd spend her days in the pool her father built. She was the first in and the last out. Her love of water started there and she carried it throughout her life.</p>
+
+      <p>As an adult, her love of fantasy and water only grew and she became a professional mermaid.</p>
+
+      <p>The story of Mermaid Aria came to be as Sherene waited to meet her niece for the very first time. Aria (the baby) was born 3.5 months early and as Sherene waited, the story formed in her mind.</p>
+
+      <p class="center"><a href="shop.html" class="btn btn-primary">Dive In!</a></p>
+    </div>
   </main>
 
   <footer class="site-footer">
     <p>&copy; 2026 Sherene Rance &middot; The Adventures of Mermaid Aria</p>
   </footer>
 
+  <style>
+    .author-page { max-width: 860px; margin: 0 auto; padding: 0 20px 48px; }
+    .author-photo { width: 100%; max-width: 420px; height: auto; margin: 24px auto; border-radius: 16px; }
+    .author-copy { line-height: 1.75; }
+    .author-name { text-align: center; color: var(--teal); font-weight: 700; margin: 8px 0 0; }
+    .author-tagline { text-align: center; margin: 4px 0 24px; }
+    .author-copy p { margin: 0 0 1.1rem; }
+    @media (min-width: 760px) { .author-photo { max-width: 480px; } }
+  </style>
+
   <script src="js/nav.js"></script>
   <script src="js/exit-intent.js"></script>
-
 </body>
 </html>
